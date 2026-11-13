@@ -16,18 +16,6 @@ Deterministic analysis engine for GitHub developers and repositories. Lightweigh
 
 ---
 
-## Commits
-
-This project follows conventional commit standard for git commit history:
-
-- `feat`: New features or capabilities
-- `fix`: Bug fixes and corrections
-- `docs`: Documentation updates
-- `refactor`: Code restructuring without functional changes
-- `chore`: Build processes, dependencies, or maintenance
-
----
-
 ## Environment Variables
 
 | Variable | Description | Source |
@@ -35,21 +23,6 @@ This project follows conventional commit standard for git commit history:
 | `GITHUB_PAT` | GitHub Personal Access Token | [github.com/settings/tokens](https://github.com/settings/tokens) |
 | `GROQ_API_KEY` | Groq API Key | [console.groq.com](https://console.groq.com) |
 
----
-
-## Quickstart
-
-### Local Development
-
-1. Install dependencies:
-```bash
-npm install
-cd frontend && npm install
-```
-
-2. Start frontend dev server:
-```bash
-npm run dev
 ```
 
 ---
